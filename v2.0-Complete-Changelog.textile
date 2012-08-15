@@ -116,4 +116,4 @@ a1dc Fixed close combat formula
 e091 fix typos
 9c1c Fixed parsing as int to prevent js string concatenation
 60dd Added close combat rules
-3177 Save position of selected equipment unit so user doesn't have to rescroll after selecting 
+3177 Save position of selected equipment unit so user doesn't have to rescroll after selecting
