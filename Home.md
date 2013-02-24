@@ -1,1 +1,1 @@
-Welcome to the openpanzer wiki!
+Welcome to the openpanzer wiki! Click on pages button to see the content available.
