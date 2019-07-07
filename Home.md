@@ -1,1 +1,3 @@
-Welcome to the openpanzer wiki! Click on pages button to see the content available.
+OpenPanzer - Panzer Marshal Wiki
+
+[[keyboard shortcuts]]
