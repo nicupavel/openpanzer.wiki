@@ -1,0 +1,14 @@
+- **E**	- Embark/Disembark
+- **M**	- Mount/Dismount
+- **S**	- Supply
+- **R**	- Replacements
+- **O**	- Over-strength
+- **U**	- Undo last move if possible
+- **N**	- Select Next Unit
+- **P**	- Select Previous Unit
+- **A**	- Toggle Air/Ground Mode
+- **H**	- Toggle Hex marks on/off
+- **B**	- Toggle Buy/Upgrade menu
+- **I**	- Toggle Inspect unit
+- **Z**	- Toggle Strategic Map
+- **Esc** - Deselect Unit. With no unit selected toggles Main Menu
