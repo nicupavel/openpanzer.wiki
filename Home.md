@@ -1,3 +1,4 @@
-OpenPanzer - Panzer Marshal Wiki
+# OpenPanzer - Panzer Marshal Wiki
 
-[[keyboard shortcuts]]
+## General Information
+- [[Keyboard Shortcuts]]
