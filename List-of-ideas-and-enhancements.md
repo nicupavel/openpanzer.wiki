@@ -24,3 +24,11 @@ the only thing it is possible to do later is to upgrade the transport unit, but 
 * Flak and anti-air units. PGII has two different unit classes, Flak and anti-air, with somewhat different rules and behaviours for each of them; however, those differences are really questionable. For instance, OpenGeneral game deprecated Flak unit class completely and model all the units as anti-air with the corresponding unit attributes. It is possible to follow the same principle and to model all Flak units as anti-air class (and in fact some Flak units are already modelled as anti-air).
 
 * Defence modifier depending on the unit direction. In the real life, it matters from which direction you attack a particular unit type. While the attack direction could be somewhat irrelevant for infantry, it would have a greater effect on tank and heavy artillery units. Since the game model knows unit direction i.e. which direction it faces, it is possible to introduce an additional defence modifier. For the sake of simplicity, the corresponding defence modifier can be assigned per a unit class.  
+
+# Interface
+
+# Media
+
+* Unit dying sound. When a unit is destroyed the same "dying" sound is played, while it could be different for different unit types, e.g. sound of crashing airplane, sunk ship, etc. 
+
+* Background/ambient music. The SCN file has the corresponding field indicating which sound clip should be played in the background. Even in those scenarios when this field has a non-empty value pointing to a particular MUS file, we do not play it.
