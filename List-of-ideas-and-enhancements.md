@@ -1,5 +1,7 @@
 This page contains a list of ideas and enhancements that have been proposed and discussed by players. 
 
+# General game behaviour and game model
+
 * Turns per day. As mentioned in [#197](https://github.com/nicupavel/openpanzer/issues/197), even though each scenario has a special parameter indicating how many turns should pass before a new calendar day starts, it is not accounted for. In other words, at the moment every turn triggers a new calendar day.
 
 * Disband/downgrade units. This enhancement has been asked by quite many people, and in fact, is part of the PGII functionality. And though unit downgrading might require more efforts, it should be relatively simple to add a new "disband" button so that we can sell the unit. To make it simple, the amount of received money can be calculated by the same formula which we use now while upgrading units.
