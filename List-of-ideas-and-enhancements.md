@@ -6,9 +6,11 @@ This page contains a list of ideas and enhancements that have been proposed and 
 
 * Profiles/rule sets. Even though we try to follow game model as defined in PGII, there are ideas and proposal to experiment with slightly different rules. As an example, artillery support during the ranged attack, ranged anti-tank attack only during LOS, etc. Instead of hard-coding all these details in the game and arguing which model we should follow, we can just introduce support for "PGII default", "OpenGeneral default", and "custom" profiles so that we can experiment with different game behaviour.
 
-# Unit model and related enhancements
+# Units and related enhancements
 
 * Disband/downgrade units. This enhancement is part of the PGII functionality. Since unit downgrading will require more efforts, we can introduce a new "disband" button so that we can sell a particular unit. To make it simple, the amount of received money can be calculated by the same formula which we use now while upgrading units.
+
+* Unit names. While SCN scenario files in most cases provide exact historical unit names (e.g. battalion/regiment/division/corps), the game does not import those names into XML files. The enhancement is to import correct unit names so that they can be displayed in the unit inspect window adding historical accuracy and realism. As a related enhancement, there should be a way to rename (at least) core units so that once a new unit is purchased, a particular name can be assigned to it.
 
 * Transport options during upgrade. As reported in [#185](https://github.com/nicupavel/openpanzer/issues/185), while upgrading a particular unit the game does not enforce you to upgrade the transportation unit, if so required. As an example, you can buy a light artillery with horses, and upgrade it later to a heavy artillery without upgrading its transport to e.g. half-track heavy tower, which could be the only option if a new heavy gun unit is purchased. 
 
