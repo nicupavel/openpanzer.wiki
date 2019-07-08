@@ -31,4 +31,4 @@ the only thing it is possible to do later is to upgrade the transport unit, but 
 
 * Unit dying sound. When a unit is destroyed the same "dying" sound is played. However, it could be different for different unit types, e.g. sound of crashing airplane, sunk ship, etc. 
 
-* Background/ambient music. The SCN file has the corresponding field indicating which sound clip should be played in the background. Even in those scenarios when this field has a non-empty value pointing to a particular MUS file, we do not play it.
+* Background/ambient music. The SCN file has the corresponding field indicating which music file should be played in the background. Even in those scenarios when this field has a non-empty value pointing to a particular MUS file, we do not play it. However, SCN files refer to music files in the PGII specific MUS format. So, one way to circumvent around the problem is to keep references in the SCN files, but convert music files into WAV format. 
