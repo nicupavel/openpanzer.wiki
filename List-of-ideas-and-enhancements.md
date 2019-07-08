@@ -23,6 +23,8 @@ the only thing it is possible to do later is to upgrade the transport unit, but 
 
 * Flak and anti-air units. PGII has two different unit classes, Flak and anti-air, with somewhat different rules and behaviours for each of them; however, those differences are really questionable. For instance, OpenGeneral game deprecated Flak unit class completely and model all the units as anti-air with the corresponding unit attributes. It is possible to follow the same principle and to model all Flak units as anti-air class (and in fact some Flak units are already modelled as anti-air).
 
+* Air and naval transports. In some scenarios it is possible to transport units over air/sea if the scenario has transport units of a particular type. However, there is no way to buy air/sea (additional) transport units. Thus, the enhancement will be to consider adding the corresponding functionality (availability of which can be controlled by PGII default or a new ruleset).
+
 * Defence modifier depending on the unit direction. In the real life, it matters from which direction you attack a particular unit type. While the attack direction could be somewhat irrelevant for infantry, it would have a greater effect on tank and heavy artillery units. Since the game model knows unit direction i.e. which direction it faces, it is possible to introduce an additional defence modifier. For the sake of simplicity, the corresponding defence modifier can be assigned per a unit class.  
 
 # Interface
