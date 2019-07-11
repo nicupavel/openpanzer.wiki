@@ -16,9 +16,13 @@ _Impact_: game engine, conversion scripts (to differentiate between supply and d
 
 # Units and related enhancements
 
-* Disband/downgrade units. This enhancement is part of the PGII functionality. Since unit downgrading will require more efforts, we can introduce a new "disband" button so that we can sell a particular unit. To make it simple, the amount of received money can be calculated by the same formula which we use now while upgrading units.
+* Disband/downgrade units.<br> 
+_Description_: This enhancement is part of the PGII functionality. Since unit downgrading will require more efforts, we can introduce a new "disband" button so that we can sell a particular unit. To make it simple, the amount of received money can be calculated by the same formula which we use now while upgrading units.<br>
+_Impact_: UI.
 
-* Unit names. While SCN scenario files in most cases provide exact historical unit names (e.g. battalion/regiment/division/corps), the game does not import those names into XML files. The enhancement is to import correct unit names so that they can be displayed in the unit inspect window adding historical accuracy and realism. As a related enhancement, there should be a way to rename (at least) core units so that once a new unit is purchased, a particular name can be assigned to it.
+* Unit names.<br> 
+_Description_: While SCN scenario files in most cases provide exact historical unit names (e.g. battalion/regiment/division/corps), the game does not import those names into XML files. The enhancement is to import correct unit names so that they can be displayed in the unit inspect window adding historical accuracy and realism. As a related enhancement, there should be a way to rename (at least) core units so that once a new unit is purchased, a particular name can be assigned to it.<br>
+_Impact_: UI, conversion tools (to add unit names into XML files), saved files.
 
 * Artillery support during ranged attack. In PGII and in the current game model, artillery support is provided only during the close combat, whereas ranged attack (e.g. from a tank) does not trigger any artillery support. However, it is more than common/normal that artillery provides support fire regardless of the distance at which you are attacked. To make it more realistic, we can assume that artillery support is provided when a unit under attack can see an attacking unit (or alternatively, when an enemy attacking unit can be seen by any unit). As an example, if a tank attacks infantry at range 2, artillery support will be provided because infantry visibility range is usually 2. At the same time, if a self-propelled gun is being attacked by a tank at range 2, no artillery support will be provided since the former has visibility range of 1. 
 
