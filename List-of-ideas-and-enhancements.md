@@ -4,11 +4,15 @@ This page contains a list of ideas and enhancements that have been proposed and 
 
 * Turns per day.<br> 
 _Description_: As mentioned in [#197](https://github.com/nicupavel/openpanzer/issues/197), even though each scenario has a special parameter indicating how many turns should pass before a new calendar day starts, it is not accounted for. In other words, at the moment every turn triggers a new calendar day.<br>
-_Impact_: game engine
+_Impact_: game engine.
 
-* Profiles/rule sets. Even though we try to follow game model as defined in PGII, there are ideas and proposal to experiment with slightly different rules. As an example, artillery support during the ranged attack, ranged anti-tank attack only during LOS, etc. Instead of hard-coding all these details in the game and arguing which model we should follow, we can just introduce support for "PGII default", "OpenGeneral default", and "custom" profiles so that we can experiment with different game behaviour.
+* Profiles/rule sets.<br> 
+_Description_: Even though we try to follow game model as defined in PGII, there are ideas and proposal to experiment with slightly different rules. As an example, artillery support during the ranged attack, ranged anti-tank attack only during LOS, etc. Instead of hard-coding all these details in the game and arguing which model we should follow, we can just introduce support for "PGII default", "OpenGeneral default", and "custom" profiles so that we can experiment with different game behaviour.<br>
+_Impact_: game engine, UI, saved files.
 
-* Deployment and supply hexes. PGII game model assumes that in the beginning of the game you can deploy units only to the deployment hexes, and in subsequent turns only supply hexes can be used. In addition to it, one deployment/supply hex can be used only for one unit per turn. It provides a mechanism for the scenario designer to control how many units you can inject without caring too much how big army you have. On the contrary to it, OpenPanzer allows to deploy as many units as possible through a single deployment hex within one turn. The enhancement is to introduce same or similar model as in PGII.
+* Deployment and supply hexes.<br> 
+_Description_: PGII game model assumes that in the beginning of the game you can deploy units only to the deployment hexes, and in subsequent turns only supply hexes can be used. In addition to it, one deployment/supply hex can be used only for one unit per turn. It provides a mechanism for the scenario designer to control how many units you can inject without caring too much how big army you have. On the contrary to it, OpenPanzer allows to deploy as many units as possible through a single deployment hex within one turn. The enhancement is to introduce same or similar model as in PGII.<br>
+_Impact_: game engine, conversion scripts (to differentiate between supply and deployment hexes).
 
 # Units and related enhancements
 
