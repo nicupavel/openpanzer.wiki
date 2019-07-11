@@ -50,6 +50,11 @@ _Description_: In PGII and in the current game model, artillery support is provi
 _Impact_: game engine.<br>
 _Ruleset specific_: yes. 
 
+* Line-of-sight fire for anti-tank guns.<br>
+_Description_: Most of anti-tank guns would require clear line-of-sight fire for the ranged attack, which is not really the case with the current model. In other words, you can initiate a ranged attack even if there is an obstacle between you and target, e.g. city, forest, mountain, etc. In the simplest form, we can just account for the terrain type and prohibit ranged attack for the anti-tank guns in case of certain terrains. There were ideas that also a unit type, if any, on the intermediate hex should be accounted for.<br>
+_Impact_: game engine.<br>
+_Ruleset specific_: yes. 
+
 * Air and naval transports.<br> 
 _Description_: In some scenarios it is possible to transport units over air/sea if the scenario has transport units of a particular type. However, there is no way to buy (additional) transport units. Thus, the enhancement is to add the corresponding functionality (availability of which can be controlled by PGII default or a new ruleset).<br>
 _Impact_: game engine, UI.<br>
