@@ -69,6 +69,10 @@ _Ruleset specific_: yes.
 
 # Media
 
+* Unit movement sound<br>
+_Description_: At the moment the unit movement sound is determined by the unit movement type, which works fine in most cases. However, there are certain exceptions such as cavalry: its logical movement type is "leg", but the sound should be something close to cavalry, not infantry. Same problem exists for truck and horse transports: both of them are modelled as "wheeled", but the movement sound could be different. Each unit description has a special field indicating an alternative movement sound, so it is possible to leverage that field to indicate an alternative movement sound when the default one does not apply.<br>
+_Impact_: equipment file, conversion tools, game engine.   
+
 * Unit dying sound. When a unit is destroyed the same "dying" sound is played. However, it could be different for different unit types, e.g. sound of crashing airplane, sunk ship, etc. 
 
 * Background/ambient music. The SCN file has the corresponding field indicating which music file should be played in the background. Even in those scenarios when this field has a non-empty value pointing to a particular MUS file, we do not play it. One of the reasons is that SCN files refer to music files in the PGII specific MUS format. So, one way to circumvent around the problem is to keep references in the SCN files, but convert music files into WAV format. As an example, if the SCN file refers to the "germany[.mus]" file, we can play "germany.wav" file. 
