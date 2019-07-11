@@ -3,7 +3,8 @@ This page contains a list of ideas and enhancements that have been proposed and 
 # General game behaviour and game model
 
 * Turns per day.<br> 
-Description: As mentioned in [#197](https://github.com/nicupavel/openpanzer/issues/197), even though each scenario has a special parameter indicating how many turns should pass before a new calendar day starts, it is not accounted for. In other words, at the moment every turn triggers a new calendar day.
+_Description_: As mentioned in [#197](https://github.com/nicupavel/openpanzer/issues/197), even though each scenario has a special parameter indicating how many turns should pass before a new calendar day starts, it is not accounted for. In other words, at the moment every turn triggers a new calendar day.<br>
+_Impact_: game engine
 
 * Profiles/rule sets. Even though we try to follow game model as defined in PGII, there are ideas and proposal to experiment with slightly different rules. As an example, artillery support during the ranged attack, ranged anti-tank attack only during LOS, etc. Instead of hard-coding all these details in the game and arguing which model we should follow, we can just introduce support for "PGII default", "OpenGeneral default", and "custom" profiles so that we can experiment with different game behaviour.
 
