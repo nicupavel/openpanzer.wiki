@@ -52,10 +52,13 @@ _Impact_: game engine, equipment files, conversion tools.
 
 * Air and naval transports.<br> 
 _Description_: In some scenarios it is possible to transport units over air/sea if the scenario has transport units of a particular type. However, there is no way to buy (additional) transport units. Thus, the enhancement is to add the corresponding functionality (availability of which can be controlled by PGII default or a new ruleset).<br>
-_Impact_: game engine, UI.
-_Ruleset_: yes.
+_Impact_: game engine, UI.<br>
+_Ruleset specific_: yes.
 
-* Defence modifier depending on the unit direction. In the real life, it matters from which direction you attack a particular unit type. While the attack direction could be somewhat irrelevant for infantry, it would have a greater effect on tank and heavy artillery units. Since the game model knows unit direction, i.e. which direction it faces, and the direction from which an attacker approaches, it is possible to apply an additional defence modifier. For the sake of simplicity, the corresponding defence modifier can be assigned per a unit class.  
+* Defence modifier depending on the unit direction.<br> 
+_Description_: In the real life, it matters from which direction you attack a particular unit type. While the attack direction could be somewhat irrelevant for infantry, it would have a greater effect on tank and heavy artillery units. Since the game model knows unit direction, i.e. which direction it faces, and the direction from which an attacker approaches, it is possible to apply an additional defence modifier. For the sake of simplicity, the corresponding defence modifier can be assigned per a unit class.<br>
+_Impact_: game engine.<br>
+_Ruleset specific_: yes.  
 
 # Interface
 
