@@ -24,11 +24,6 @@ _Impact_: UI.
 _Description_: While SCN scenario files in most cases provide exact historical unit names (e.g. battalion/regiment/division/corps), the game does not import those names into XML files. The enhancement is to import correct unit names so that they can be displayed in the unit inspect window adding historical accuracy and realism. As a related enhancement, there should be a way to rename (at least) core units so that once a new unit is purchased, a particular name can be assigned to it.<br>
 _Impact_: UI, conversion tools (to add unit names into XML files), saved files.
 
-* Artillery support during ranged attack.<br> 
-_Description_: In PGII and in the current game model, artillery support is provided only during the close combat, whereas ranged attack (e.g. from a tank) does not trigger any artillery support. However, it is more than common/normal that artillery provides support fire regardless of the distance at which you are attacked. To make it more realistic, we can assume that artillery support is provided when a unit under attack can see an attacking unit (or alternatively, when an enemy attacking unit can be seen by any unit). As an example, if a tank attacks infantry at range 2, artillery support will be provided because infantry visibility range is usually 2. At the same time, if a self-propelled gun is being attacked by a tank at range 2, no artillery support will be provided since the former has visibility range of 1.<br>
-_Impact_: game engine.<br>
-_Ruleset specific_: yes. 
-
 * Transport options during upgrade.<br> 
 _Description_: As reported in [#185](https://github.com/nicupavel/openpanzer/issues/185), while upgrading a particular unit the game does not enforce you to upgrade the transportation unit, if so required. As an example, you can buy a light artillery with horses, and upgrade it later to a heavy artillery without upgrading its transport to e.g. half-track heavy tower, which could be the only option if a new heavy gun unit is purchased.<br>
 _Impact_: game engine. 
@@ -49,6 +44,11 @@ _Impact_: game engine, conversion tools.
 * Flak and anti-air units.<br> 
 _Description_: PGII has two different unit classes, Flak and anti-air, with somewhat different rules and behaviours for each of them; however, those differences are really questionable. For instance, OpenGeneral game deprecated Flak unit class completely and model all the units as anti-air with the corresponding unit attributes. It is possible to follow the same principle and to model all Flak units as anti-air class (and in fact some Flak units are already modelled as anti-air).<br>
 _Impact_: game engine, equipment files, conversion tools.
+
+* Artillery support during ranged attack.<br> 
+_Description_: In PGII and in the current game model, artillery support is provided only during the close combat, whereas ranged attack (e.g. from a tank) does not trigger any artillery support. However, it is more than common/normal that artillery provides support fire regardless of the distance at which you are attacked. To make it more realistic, we can assume that artillery support is provided when a unit under attack can see an attacking unit (or alternatively, when an enemy attacking unit can be seen by any unit). As an example, if a tank attacks infantry at range 2, artillery support will be provided because infantry visibility range is usually 2. At the same time, if a self-propelled gun is being attacked by a tank at range 2, no artillery support will be provided since the former has visibility range of 1.<br>
+_Impact_: game engine.<br>
+_Ruleset specific_: yes. 
 
 * Air and naval transports.<br> 
 _Description_: In some scenarios it is possible to transport units over air/sea if the scenario has transport units of a particular type. However, there is no way to buy (additional) transport units. Thus, the enhancement is to add the corresponding functionality (availability of which can be controlled by PGII default or a new ruleset).<br>
