@@ -14,6 +14,9 @@ _Impact_: game engine, UI, saved files.
 _Description_: PGII game model assumes that in the beginning of the game you can deploy units only to the deployment hexes, and in subsequent turns only supply hexes can be used. In addition to it, one deployment/supply hex can be used only for one unit per turn. It provides a mechanism for the scenario designer to control how many units you can inject without caring too much how big army you have. On the contrary to it, OpenPanzer allows to deploy as many units as possible through a single deployment hex within one turn. The enhancement is to introduce same or similar model as in PGII.<br>
 _Impact_: game engine, conversion scripts (to differentiate between supply and deployment hexes).
 
+* MAPX format.<br>
+Each scenario has associated map, which effectively comprises the background image and the MAP file that defines parameters of each hex (e.g. terrain type, roads, etc). One of the downsides of the MAP file is that it does not provide any railroad information. Even though the background map image may have railroads, there is no information on them. As a result, we cannot use properly railroad units, such as armoured trains and artillery on rail cars. 
+
 # Units and related enhancements
 
 * Disband/downgrade units.<br> 
