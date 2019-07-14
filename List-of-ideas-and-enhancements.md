@@ -15,7 +15,7 @@ _Description_: PGII game model assumes that in the beginning of the game you can
 _Impact_: game engine, conversion scripts (to differentiate between supply and deployment hexes).
 
 * MAPX format.<br>
-_Description_: Each scenario has associated map, which effectively comprises the background image and the MAP file that defines parameters of each hex (e.g. terrain type, roads, etc). One of the downsides of the legacy MAP file format is that it does not provide any railroad information. Even though the background map image may have railroads, there is no information on them. As a result, we cannot use properly railroad units, such as armoured trains and artillery on rail cars, etc. At the same time, quite many maps come with both MAP and MAPX files, so it is possible to switch to the MAPX format.<br>  
+_Description_: Each scenario has associated map, which effectively comprises the background image and the MAP file that defines parameters of each hex (e.g. terrain type, roads, etc). One of the downsides of the legacy MAP file format is that it does not provide any railroad information. Even though the background map image may have railroads, there is no information on them. As a result, we cannot use properly railroad units, such as armoured trains and artillery on rail cars, etc. At the same time, quite many maps come with both MAP and MAPX files, so it is possible to switch to the MAPX format.
 _Impact_: conversion tools.
 
 * Railroads.<br>
