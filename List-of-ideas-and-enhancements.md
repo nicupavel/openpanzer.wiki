@@ -15,11 +15,11 @@ _Description_: PGII game model assumes that in the beginning of the game you can
 _Impact_: game engine, conversion scripts (to differentiate between supply and deployment hexes).
 
 * MAPX format.<br>
-_Description_: Each scenario has associated map, which effectively comprises the background image and the MAP file that defines parameters of each hex (e.g. terrain type, roads, etc). One of the downsides of the legacy MAP file format is that it does not provide any railroad information. Even though the background map image may have railroads, there is no information on them. As a result, we cannot use properly railroad units, such as armoured trains and artillery on rail cars, etc. At the same time, quite many maps come with both MAP and MAPX files, so it is possible to switch to the MAPX format.<br>
+_Description_: Each scenario has associated map, which effectively comprises the background image and the MAP file that defines parameters of each hex (e.g. terrain type, roads, etc). One of the downsides of the legacy MAP file format is that it does not provide any railroad information. Even though the background map image may have railroads, there is no information on them. As a result, we cannot use properly railroad units, such as armoured trains and artillery on rail cars, etc. At the same time, since quite many maps come with both MAP and MAPX files, it is possible to switch to the MAPX format that will enable new features. For the sake of backward compatibility, the conversion tools can search first for the MAPX file and fallback to MAP file if needed.<br>
 _Impact_: conversion tools.
 
 * Railroads.<br>
-_Description_: Referring to the item above, once we have information on railroads we can introduce a range of railroad based units. The next logical step would be even to enable railroad transports.<br>
+_Description_: Referring to the item above, once we have information on railroads we can support properly  railroad based units such as armoured trains (refer to [#160](https://github.com/nicupavel/openpanzer/issues/160)). The next logical step would be even to enable railroad transports.<br>
 _Impact_: game engine.
 
 # Units and related enhancements
@@ -54,17 +54,17 @@ _Description_: PGII has two different unit classes, Flak and anti-air, with some
 _Impact_: game engine, equipment files, conversion tools(?).
 
 * Artillery support during ranged attack.<br> 
-_Description_: In PGII and in the current game model, artillery support is provided only during the close combat, whereas ranged attack (e.g. from a tank) does not trigger any artillery support. However, it is more than common/normal that artillery provides support fire regardless of the distance at which you are attacked. To make it more realistic, we can assume that artillery support is provided when a unit under attack can see an attacking unit (or alternatively, when an enemy attacking unit can be seen by any unit). As an example, if a tank attacks infantry at range 2, artillery support will be provided because infantry visibility range is usually 2. At the same time, if a self-propelled gun is being attacked by a tank at range 2, no artillery support will be provided since the former has visibility range of 1.<br>
+_Description_: In PGII and in the current game model, artillery support is provided only during the close combat, whereas ranged attack (e.g. from a tank) does not trigger any artillery support. However, it is more than common/normal that artillery provides support fire regardless of the distance at which you are attacked (refer to the following discussion in [#187](https://github.com/nicupavel/openpanzer/issues/187)). To make it more realistic, we can assume that artillery support is provided when a unit under attack can see an attacking unit (or alternatively, when an enemy attacking unit can be seen by any unit). As an example, if a tank attacks infantry at range 2, artillery support will be provided because infantry visibility range is usually 2. At the same time, if a self-propelled gun is being attacked by a tank at range 2, no artillery support will be provided since the former has visibility range of 1.<br>
 _Impact_: game engine.<br>
 _Ruleset specific_: yes. 
 
 * Line-of-sight fire for anti-tank guns.<br>
-_Description_: Most of anti-tank guns would require clear line-of-sight fire for the ranged attack, which is not really the case with the current model. In other words, you can initiate a ranged attack even if there is an obstacle between you and target, e.g. city, forest, mountain, etc. In the simplest form, we can just account for the terrain type and prohibit ranged attack for the anti-tank guns in case of certain terrains. There were ideas that also a unit type, if any, on the intermediate hex should be accounted for.<br>
+_Description_: Most of anti-tank guns would require clear line-of-sight fire for the ranged attack, which is not really the case with the current game model (refer to discussion in [#116](https://github.com/nicupavel/openpanzer/issues/116)). In other words, you can initiate a ranged attack even if there is an obstacle between you and target, e.g. city, forest, mountain, etc. In the simplest form, we can just account for the terrain type and prohibit ranged attack for the anti-tank guns in case of certain terrains. There were ideas that also a unit type, if any, on the intermediate hex should be accounted for.<br>
 _Impact_: game engine.<br>
 _Ruleset specific_: yes. 
 
 * Air and naval transports.<br> 
-_Description_: In some scenarios it is possible to transport units over air/sea if the scenario has transport units of a particular type. However, there is no way to buy (additional) transport units. Thus, the enhancement is to add the corresponding functionality (availability of which can be controlled by PGII default or a new ruleset).<br>
+_Description_: In some scenarios it is possible to transport units over air/sea if the scenario has transport units of a particular type. However, there is no way to buy (additional) transport units. Thus, the enhancement is to add the corresponding functionality, availability of which can be further controlled by PGII default or a new ruleset ([#120](https://github.com/nicupavel/openpanzer/issues/120)).<br>
 _Impact_: game engine, UI.<br>
 _Ruleset specific_: yes.
 
