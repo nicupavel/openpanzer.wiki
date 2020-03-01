@@ -7,7 +7,8 @@
 - **N**	- Select Next Unit
 - **P**	- Select Previous Unit
 - **A**	- Toggle Air/Ground Mode
-- **H**	- Toggle Hex marks on/off
+- **H**	- Toggle Hex marks on/off (also adds back Labels)
+- **L** - Hides Labels over the cities/objectives/units
 - **B**	- Toggle Buy/Upgrade menu
 - **I**	- Toggle Inspect unit
 - **Z**	- Toggle Strategic Map
